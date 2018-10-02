@@ -1,7 +1,35 @@
-- When I log in, either prekey messages get published or a messages says that we have enough prekey messages
-- When I click on the OTR button and the other participant is offline or online, an OTR conversation is started
-- I am able to send encrypted messages
-- The other participant is able to receive my message and send messages as well
+Assumptions:
+- This test will be run with alice@ and bob@ running with the localhost xmpp server
+
+Before running test:
+- Start Pidgin:
+  - Enable alice@ and bob@
+  - Shut down Pidgin
+- Remove all published values in prekey server.
+- Remove all files starting with `otr4.` in the Pidgin configuration directory (defaults to `~/.purple`). 
+- Remove any entries in the `otr.fingerprints` file (in the Pidgin configuration directory) that is for alice@ or bob@
+- Make sure the XMPP server, otrng prekey server and XMPP prekey server are running
+
+Running the test (online version):
+- Start Pidgin
+- ENSURE that you see (in the console output) (the order will vary)
+  - "Prekey Server: we have 0 prekey messages stored." two times
+  - "Prekey Server: Publishing prekey messages." two times
+  - "Prekey Server: received success" two times
+- Double click on "bob@localhost" to open a conversation window with Bob
+- Click the "OTR" menu
+- ENSURE that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled 
+- Click on "Start private conversation"
+- ENSURE that it says "Unverified conversation started." in the conversation window with bob@
+- Type "Hello, Bob" and press enter.
+- ENSURE that the message shows up in the conversation window with bob@
+- Switch to bob's conversation window with alice@
+- ENSURE that it says "Unverified conversation started".
+- ENSURE that the "Hello, Bob" message shows up in that window
+- Type "Oh, hi Alice" and press enter.
+- ENSURE that the message shows up in the conversation window with alice@
+- Switch to alice's conversation window with bob@
+- ENSURE that the "Oh, hi Alice" message shows up in that window
 - When either participant wants to authenticate , they are able to click the 'Authenticate buddy' button 
 - An screen appears where you can authenticate by verifying the fingerprints
 - The other participant fills the fingerprint information
