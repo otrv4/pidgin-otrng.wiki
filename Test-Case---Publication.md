@@ -48,7 +48,8 @@ This test script serves the purpose of making sure that publication of different
 - **Ensure** that the `pp.bin` file is the same as the one you stored earlier
 - **Ensure** that the files in `pm` have not been modified either
 
-TODO: write another test case that triggers prekey profile publication
-TODO: write another test case where we remove the long term key, trigger publication of both client profile and prekey profile
-TODO: start a non-interactive conversation and make sure a prekey message disappears from the server
-TODO: remove all prekey messages from the server, and make sure a republication happens, without touching the client profile and prekey profile
+
+- TODO: write another test case that triggers prekey profile publication
+- TODO: write another test case where we remove the long term key, trigger publication of both client profile and prekey profile
+- TODO: start a non-interactive conversation and make sure a prekey message disappears from the server
+- TODO: remove all prekey messages from the server, and make sure a republication happens, without touching the client profile and prekey profile
