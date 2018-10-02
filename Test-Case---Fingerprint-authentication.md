@@ -50,3 +50,9 @@ Running the test (online version):
   - The entry with the first column being "alice@localhost" does not have a final column that says "trusted"
   - The entry with the first column being "bob@localhost" has the same 14 groups of letters that was displayed in the verification window
 - Stop Pidgin
+- Start Pidgin
+- Double click on "bob@localhost" to open a conversation window with Bob
+- Click the "OTR" menu
+- Click "Start private conversation"
+- **Ensure** that "Private conversation started." is written in the conversation window
+- **Ensure** that the "Authenticate buddy" option is not available on the "OTR" menu, but the "Reauthenticate buddy" option is
