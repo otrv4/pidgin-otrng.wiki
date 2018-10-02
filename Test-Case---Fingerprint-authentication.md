@@ -30,6 +30,16 @@ Running the test (online version):
 - **Ensure** that the message shows up in the conversation window with alice@
 - Switch to alice's conversation window with bob@
 - **Ensure** that the "Oh, hi Alice" message shows up in that window
-- When either participant wants to authenticate , they are able to click the 'Authenticate buddy' button 
-- An screen appears where you can authenticate by verifying the fingerprints
-- The other participant fills the fingerprint information
+- Press the "OTR" menu, and then "Authenticate buddy"
+- Change the dropdown to the "Manual fingerprint verification" option
+- **Ensure** that you see 14 groups of 8 hexadecimal characters for alice@ and another for bob@
+- Copy the fingerprints to a temporary text file outside of Pidgin
+- Switch the "I have not" dropdown to say "I have"
+- Press the "Authenticate" button
+- **Ensure** that a new message saying "The privacy status of the current conversation is now: Private" has appeared in your window
+- Press the "OTR" menu
+- **Ensure** that the "Authenticate buddy" option has been replaced with "Reauthenticate buddy"
+- Switch over to bob's conversation window with alice@
+- **Ensure** that no message has shown up in that conversation window
+- Press the "OTR" menu
+- **Ensure** that the "Authenticate buddy" option is still available there
