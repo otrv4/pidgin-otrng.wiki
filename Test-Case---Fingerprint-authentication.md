@@ -57,3 +57,20 @@
 - Click "Start private conversation"
 - **Ensure** that "Private conversation started." is written in the conversation window
 - **Ensure** that the "Authenticate buddy" option is not available on the "OTR" menu, but the "Reauthenticate buddy" option is
+- Close the conversation windows
+- Press the "Tools" menu, then "Plugins"
+- Scroll down to "Off-the-Record Messaging nextgen" and highlight the entry
+- Click the "Configure Plugin" button
+- Click the "Known fingerprints" tab
+- **Ensure** that the two lines shown here match what you verified in the otr4.fingerprints file earlier
+- **Ensure** that none of the four buttons are enabled
+- Click the line where "alice@localhost" is in the first column
+- **Ensure** that the "Start private conversation", "Verify fingerprint" and "Forget fingerprint" buttons are enabled
+- Click the "Verify fingerprint" button
+- **Ensure** that the two sets of fingerprints are the same as the ones you saved earlier
+- Switch the "I have not" drop down to "I have"
+- **Ensure** that the "Verified" column in the previous window hasn't changed from "No"
+- Press the "OK" button
+- **Ensure** that the "Verified" column in the "Known fingerprints" window has changed to "Yes"
+- Shut down Pidgin
+- **Ensure** that both lines in the `otr4.fingerprints` file now has "trusted" in the final column
