@@ -35,6 +35,7 @@ Running the test (online version):
 - **Ensure** that you see 14 groups of 8 hexadecimal characters for alice@ and another for bob@
 - Copy the fingerprints to a temporary text file outside of Pidgin
 - Switch the "I have not" dropdown to say "I have"
+- **Ensure** that nothing shows up in the conversation window yet
 - Press the "Authenticate" button
 - **Ensure** that a new message saying "The privacy status of the current conversation is now: Private" has appeared in your window
 - Press the "OTR" menu
