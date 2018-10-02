@@ -8,7 +8,7 @@
   - FILL HERE
 
 
-## Running the test (online version)
+## Running the test (online version, initiator ends the private conversation)
 - Start Pidgin as alice@
 - Double click on "bob@localhost" to open a conversation window with Bob
 - Click the "OTR" menu
@@ -19,18 +19,52 @@
 - **Ensure** that the message shows up in the conversation window with bob@
 
 - Switch to bob's conversation window with alice@
-- **Ensure** that it says "Unverified conversation started".
+- **Ensure** that it says "Verified conversation started" or "Unverified conversation started."
 - **Ensure** that the "Hello, Bob" message shows up in that window
 - Type "Oh, hi Alice" and press enter.
 - **Ensure** that the message shows up in the conversation window with alice@
 
 - Switch to alice's conversation window with bob@
 - **Ensure** that the "Oh, hi Alice" message shows up in that window
-- Press the "OTR" menu, and then "Finish private conversation"
-- **Ensure** conversation is finished
+- Press the "OTR" menu, and then "End private conversation"
+- **Ensure** that it says "Private conversation lost."
+- **Ensure** the OTR conversation status displays "Not Private"
 
 - Switch to bob's conversation window with alice@
-- **Ensure** conversation is finished
+- **Ensure** that it says "Private conversation lost."
+- **Ensure** the OTR conversation status displays "Finished"
+
+
+## Running the test (online version, responder ends the private conversation)
+- Start Pidgin as alice@
+- Double click on "bob@localhost" to open a conversation window with Bob
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled 
+- Click on "Start private conversation"
+- **Ensure** that it says "Verified conversation started" or "Unverified conversation started." in the conversation window with bob@ (Message depends on context but it's not relevant)
+- Type "Hello, Bob" and press enter.
+- **Ensure** that the message shows up in the conversation window with bob@
+
+- Switch to bob's conversation window with alice@
+- **Ensure** that it says "Verified conversation started" or "Unverified conversation started."
+- **Ensure** that the "Hello, Bob" message shows up in that window
+- Type "Oh, hi Alice" and press enter.
+- **Ensure** that the message shows up in the conversation window with alice@
+
+- Switch to alice's conversation window with bob@
+- **Ensure** that the "Oh, hi Alice" message shows up in that window
+
+- Switch to bob's conversation window with alice@
+- Press the "OTR" menu, and then "End private conversation"
+- **Ensure** that it says "Private conversation lost."
+- **Ensure** the OTR conversation status displays "Not Private"
+
+- Switch to alice's conversation window with bob@
+- **Ensure** that it says "Private conversation lost."
+- **Ensure** the OTR conversation status displays "Finished"
+
+
+## Running the test (offline version, initiator ends the private conversation)
 
 
 
