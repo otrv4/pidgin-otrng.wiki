@@ -12,24 +12,24 @@ Before running test:
 
 Running the test (online version):
 - Start Pidgin
-- *Ensure* that you see (in the console output) (the order will vary)
+- **Ensure** that you see (in the console output) (the order will vary)
   - "Prekey Server: we have 0 prekey messages stored." two times
   - "Prekey Server: Publishing prekey messages." two times
   - "Prekey Server: received success" two times
 - Double click on "bob@localhost" to open a conversation window with Bob
 - Click the "OTR" menu
-- *Ensure* that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled 
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled 
 - Click on "Start private conversation"
-- *Ensure* that it says "Unverified conversation started." in the conversation window with bob@
+- **Ensure** that it says "Unverified conversation started." in the conversation window with bob@
 - Type "Hello, Bob" and press enter.
-- *Ensure* that the message shows up in the conversation window with bob@
+- **Ensure** that the message shows up in the conversation window with bob@
 - Switch to bob's conversation window with alice@
-- *Ensure* that it says "Unverified conversation started".
-- *Ensure* that the "Hello, Bob" message shows up in that window
+- **Ensure** that it says "Unverified conversation started".
+- **Ensure** that the "Hello, Bob" message shows up in that window
 - Type "Oh, hi Alice" and press enter.
-- *Ensure* that the message shows up in the conversation window with alice@
+- **Ensure** that the message shows up in the conversation window with alice@
 - Switch to alice's conversation window with bob@
-- *Ensure* that the "Oh, hi Alice" message shows up in that window
+- **Ensure** that the "Oh, hi Alice" message shows up in that window
 - When either participant wants to authenticate , they are able to click the 'Authenticate buddy' button 
 - An screen appears where you can authenticate by verifying the fingerprints
 - The other participant fills the fingerprint information
