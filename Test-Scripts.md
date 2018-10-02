@@ -7,4 +7,5 @@ These tests are not expected to be exhaustive - we should not have manual test c
 - [Ending a conversation](Test-Case---Ending-a-conversation)
 - [SMP authentication](Test-Case---SMP-authentication)
 - [Fingerprint authentication](Test-Case---Fingerprint-authentication)
+- [Publication](Test-Case---Publication)
 
