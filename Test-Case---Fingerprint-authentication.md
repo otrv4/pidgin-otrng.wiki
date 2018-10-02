@@ -43,3 +43,10 @@ Running the test (online version):
 - **Ensure** that no message has shown up in that conversation window
 - Press the "OTR" menu
 - **Ensure** that the "Authenticate buddy" option is still available there
+- Open up the file "otr4.fingerprints" 
+- **Ensure** the content:
+  - There are two entries, one where the first column is "bob@localhost" and the second column is "alice@localhost", and a second entry where the two columns are switched
+  - The entry with the first column being "bob@localhost" has a final column that says "trusted"
+  - The entry with the first column being "alice@localhost" does not have a final column that says "trusted"
+  - The entry with the first column being "bob@localhost" has the same 14 groups of letters that was displayed in the verification window
+- Stop Pidgin
