@@ -1,7 +1,7 @@
-Assumptions:
+## Assumptions
 - This test will be run with alice@ and bob@ running with the localhost xmpp server
 
-Before running test:
+## Before running test
 - Start Pidgin:
   - Enable alice@ and bob@
   - Shut down Pidgin
@@ -10,7 +10,7 @@ Before running test:
 - Remove any entries in the `otr.fingerprints` file (in the Pidgin configuration directory) that is for alice@ or bob@
 - Make sure the XMPP server, otrng prekey server and XMPP prekey server are running
 
-Running the test (online version):
+## Running the test (online version)
 - Start Pidgin
 - **Ensure** that you see (in the console output) (the order will vary)
   - "Prekey Server: we have 0 prekey messages stored." two times
