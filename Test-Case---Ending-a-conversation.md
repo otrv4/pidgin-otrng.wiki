@@ -182,4 +182,109 @@
 - Double click on "alice@localhost" to open a conversation window with Alice
 - **Ensure** the OTR conversation status displays "Not Private"
 
-# Test Case 2 - Configuration Panel
+# Test Case 2 - Configuration Panel ("Know fingerprints" tab)
+
+### Before running test (online version)
+- Make sure the XMPP server is running
+- Start Pidgin:
+  - Enable alice@ and bob@
+- Make sure alice and bob have each other's fingerprint verified
+***
+
+### Running the test (online version, initiator ends the private conversation)
+- Start Pidgin
+- Open the plugins list in "Tools->Plugins"
+- Find the "Off-the-Record Messaging nextgen" plugin and click the "Configure
+  Plugin" button
+- Click the "Known Fingerprints" tab
+- Click the bob@ entry
+- **Ensure** that "Start private conversation" is enabled, while "End private
+  conversation" is not disabled
+- Click on "Start private conversation"
+- **Ensure** that it says "Private conversation started" on the conversation
+  window
+- Type "Hello, Bob" and press enter.
+- **Ensure** that the message shows up in the conversation window with bob@
+<br>
+
+- Switch to bob's conversation window with alice@
+- **Ensure** that it says "Private conversation started"
+- **Ensure** that the "Hello, Bob" message shows up in that window
+- Type "Oh, hi Alice" and press enter.
+- **Ensure** that the message shows up in the conversation window with alice@
+<br>
+
+- Switch to alice's conversation window with bob@
+- **Ensure** that the "Oh, hi Alice" message shows up in that window
+<br>
+
+- Switch to the "Known Fingerprints" window
+- Click the bob@ entry
+- **Ensure** that "End private conversation" is enabled, while "Start private
+  conversation" is not disabled
+- Click on "End private conversation"
+<br>
+
+- Switch to alice's conversation window with bob@
+- **Ensure** that it says "Private conversation lost."
+- **Ensure** the OTR conversation status displays "Not Private"
+<br>
+
+- Switch to bob's conversation window with alice@
+- **Ensure** that it says "Private conversation lost."
+- **Ensure** the OTR conversation status displays "Finished"
+***
+
+### Running the test (online version, responder ends the private conversation)
+- Start Pidgin
+- Open the plugins list in "Tools->Plugins"
+- Find the "Off-the-Record Messaging nextgen" plugin and click the "Configure
+  Plugin" button
+- Click the "Known Fingerprints" tab
+- Click the bob@ entry
+- **Ensure** that "Start private conversation" is enabled, while "End private
+  conversation" is not disabled
+- Click on "Start private conversation"
+- **Ensure** that it says "Private conversation started" on the conversation
+  window
+- Type "Hello, Bob" and press enter.
+- **Ensure** that the message shows up in the conversation window with bob@
+<br>
+
+- Switch to bob's conversation window with alice@
+- **Ensure** that it says "Private conversation started"
+- **Ensure** that the "Hello, Bob" message shows up in that window
+- Type "Oh, hi Alice" and press enter.
+- **Ensure** that the message shows up in the conversation window with alice@
+<br>
+
+- Switch to alice's conversation window with bob@
+- **Ensure** that the "Oh, hi Alice" message shows up in that window
+<br>
+
+- Switch to the "Known Fingerprints" window
+- Click the alice@ entry
+- **Ensure** that "End private conversation" is enabled, while "Start private
+  conversation" is not disabled
+- Click on "End private conversation"
+<br>
+
+- Switch to bob's conversation window with alice@
+- **Ensure** that it says "Private conversation lost."
+- **Ensure** the OTR conversation status displays "Not Private" in the
+  conversation window
+  tab"
+<br>
+
+- Switch to alice's conversation window with bob@
+- **Ensure** that it says "Private conversation lost."
+- **Ensure** the OTR conversation status displays "Finished" in the
+  conversation window
+<br>
+
+- Switch to the "Known Fingerprints" window
+- **Ensure** the column status displays "Not Private" in alices's entry
+- **Ensure** the column status displays "Finished" in bob's entry
+- **Ensure** that "Start private conversation" is enabled, while "End private
+  conversation" is not disabled
+*** 
