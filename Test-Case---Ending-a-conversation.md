@@ -1,6 +1,9 @@
-## Assumptions
+### Assumptions
 - This test will be run with alice@ and bob@ running with the localhost xmpp server
 ***
+
+# Test Case 1 - Conversation window
+
 ### Before running test (online version)
 - Make sure the XMPP server is running
 - Start Pidgin:
@@ -127,7 +130,6 @@
 - Type "Hello, Bob" and press enter.
 - **Ensure** that the message shows up in the conversation window with bob@
 
-
 - Enable bob@
 - Switch to bob's conversation window with alice@
 - **Ensure** that it says "Verified conversation started" or "Unverified conversation started."
@@ -135,16 +137,13 @@
 - Type "Oh, hi Alice" and press enter.
 - **Ensure** that the message shows up in the conversation window with alice@
 
-
 - Switch to alice's conversation window with bob@
 - **Ensure** that the "Oh, hi Alice" message shows up in that window
-
 
 - Switch to bob's conversation window with alice@
 - Press the "OTR" menu, and then "End private conversation"
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Not Private"
-
 
 - Switch to alice's conversation window with bob@
 - **Ensure** that it says "Private conversation lost."
@@ -165,7 +164,6 @@
 - Type "Hello, Bob" and press enter.
 - **Ensure** that the message shows up in the conversation window with bob@
 
-
 - Enable bob@
 - Switch to bob's conversation window with alice@
 - **Ensure** that it says "Verified conversation started" or "Unverified conversation started."
@@ -174,14 +172,14 @@
 - **Ensure** that the message shows up in the conversation window with alice@
 - Disable bob@
 
-
 - Switch to alice's conversation window with bob@
 - **Ensure** that the "Oh, hi Alice" message shows up in that window
 - Press the "OTR" menu, and then "End private conversation"
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Not Private"
 
-
 - Enable bob@
 - Double click on "alice@localhost" to open a conversation window with Alice
 - **Ensure** the OTR conversation status displays "Not Private"
+
+# Test Case 2 - Configuration Panel
