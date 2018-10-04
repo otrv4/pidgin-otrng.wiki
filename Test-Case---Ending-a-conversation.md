@@ -293,7 +293,11 @@
 <br>
 
 - Switch to the "Known Fingerprints" window
+- Click the alice@ entry
 - **Ensure** the column status displays "Not Private" in alices's entry
+- **Ensure** that "Start private conversation" is enabled, while "End private
+  conversation" is not disabled
+- Click the bob@ entry
 - **Ensure** the column status displays "Finished" in bob's entry
 - **Ensure** that "Start private conversation" is enabled, while "End private
   conversation" is not disabled
