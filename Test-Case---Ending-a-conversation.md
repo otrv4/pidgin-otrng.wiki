@@ -33,11 +33,15 @@
 - Press the "OTR" menu, and then "End private conversation"
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Not Private"
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled
 <br>
 
 - Switch to bob's conversation window with alice@
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Finished"
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled
 ***
 
 ### Running the test (online version, responder ends the private conversation)
@@ -66,11 +70,15 @@
 - Press the "OTR" menu, and then "End private conversation"
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Not Private"
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled
 <br>
 
 - Switch to alice's conversation window with bob@
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Finished"
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled
 ***
 
 
