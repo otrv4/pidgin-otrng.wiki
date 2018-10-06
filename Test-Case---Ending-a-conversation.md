@@ -120,11 +120,15 @@
 - Press the "OTR" menu, and then "End private conversation"
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Not Private"
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled
 <br>
 
 - Switch to bob's conversation window with alice@
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Finished"
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled
 ***
 
 ### Running the test (offline version, responder ends the private conversation)
@@ -158,11 +162,15 @@
 - Press the "OTR" menu, and then "End private conversation"
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Not Private"
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled
 <br>
 
 - Switch to alice's conversation window with bob@
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Finished"
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled
 ***
 
 ### Running the test (offline version, initiator ends the private conversation when responder went offline)
@@ -194,11 +202,15 @@
 - Press the "OTR" menu, and then "End private conversation"
 - **Ensure** that it says "Private conversation lost."
 - **Ensure** the OTR conversation status displays "Not Private"
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled
 <br>
 
 - Enable bob@
 - Double click on "alice@localhost" to open a conversation window with Alice
 - **Ensure** the OTR conversation status displays "Not Private"
+- Click the "OTR" menu
+- **Ensure** that "Start private conversation" is enabled, while "End private conversation" and "Authenticate buddy" are not enabled
 
 # Test Case 2 - Configuration Panel ("Know fingerprints" tab)
 
@@ -217,7 +229,7 @@
 - Click the "Known Fingerprints" tab
 - Click the bob@ entry
 - **Ensure** that "Start private conversation" is enabled, while "End private
-  conversation" is not disabled
+  conversation" is disabled
 - Click on "Start private conversation"
 - **Ensure** that it says "Private conversation started" on the conversation
   window
@@ -239,7 +251,7 @@
 - Switch to the "Known Fingerprints" window
 - Click the bob@ entry
 - **Ensure** that "End private conversation" is enabled, while "Start private
-  conversation" is not disabled
+  conversation" is disabled
 - Click on "End private conversation"
 <br>
 
@@ -261,7 +273,7 @@
 - Click the "Known Fingerprints" tab
 - Click the bob@ entry
 - **Ensure** that "Start private conversation" is enabled, while "End private
-  conversation" is not disabled
+  conversation" is disabled
 - Click on "Start private conversation"
 - **Ensure** that it says "Private conversation started" on the conversation
   window
@@ -283,7 +295,7 @@
 - Switch to the "Known Fingerprints" window
 - Click the alice@ entry
 - **Ensure** that "End private conversation" is enabled, while "Start private
-  conversation" is not disabled
+  conversation" is disabled
 - Click on "End private conversation"
 <br>
 
@@ -304,9 +316,9 @@
 - Click the alice@ entry
 - **Ensure** the column status displays "Not Private" in alices's entry
 - **Ensure** that "Start private conversation" is enabled, while "End private
-  conversation" is not disabled
+  conversation" is disabled
 - Click the bob@ entry
 - **Ensure** the column status displays "Finished" in bob's entry
 - **Ensure** that "Start private conversation" is enabled, while "End private
-  conversation" is not disabled
+  conversation" is disabled
 *** 
