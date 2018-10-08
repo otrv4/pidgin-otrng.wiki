@@ -33,8 +33,7 @@
 
 - Switch to bob's conversation window with alice@
 - **Ensure** that it says "Unverified conversation started".
-// Review
-- **Ensure** that it says "The privacy status of the current conversation is
+- [//Review](https://github.com/otrv4/pidgin-otrng/issues/88#issuecomment-427962188) **Ensure** that it says "The privacy status of the current conversation is
   now: Unverified"
 - **Ensure** that the "Hello, Bob" message shows up in that window
 - Type "Oh, hi Alice" and press enter.
