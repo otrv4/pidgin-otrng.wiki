@@ -1,4 +1,7 @@
-* I check that I have the correct persisted values: client profile, prekey profile, private key, forging key, prekey messages, fingerprints, and shared prekey file.
+## Assumptions
+- This test will be run with @alice and @bob running with the localhost xmpp server
+## Running the test
+- I check that I have the correct persisted values: client profile, prekey profile, private key, forging key, prekey messages, fingerprints, and shared prekey file.
 * I open pidgin with the otr-ng plugin enabled.
 * I activate my account and enter my password (if needed)
 * I successfully log in
