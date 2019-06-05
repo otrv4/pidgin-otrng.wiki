@@ -39,15 +39,19 @@ This test script serves the purpose of making sure that publication of different
           - `pm`
             - (exactly 100 files, ending in `.bin`)
 - Copy the `cp.bin` and `pp.bin` files somewhere, for comparison
-- Open `otr4.client_profile` in the Pidgin configuration directory and delete the line for alice@, and the following line. (This should leave two lines left in the file)
+
+### Republishing the Client profile
+
+- Open `otr4.client_profile` in the Pidgin configuration directory and delete the line for alice@, and the following line (this should leave only two lines left in the file).
 - Start Pidgin
 - **Ensure** that you see (in the console output) (the order will vary)
-  - "Prekey Server: we have 100 prekey messages stored." two times
-  - TODO: this should trigger a publication of the client profile, but since this isn't done yet, we don't know what the output should be
+  - "Prekey Server: we have 'x' prekey messages stored"
+  - Start an offline conversation with Bob.
+  - This should trigger the publication of the new client profile: this line should show up "Prekey Server: Publishing Client Profile" and "Prekey Server: received success"
 - Shut down Pidgin
 - Look in the prekey server data storage tree, inside `93C5`/`93C56F4408CFF66F0A929AEA8E3940E753C3275E5622582AE3010E7277B7696C`/ALICE_ITAG
 - **Ensure** that the `cp.bin` file is different from the one you stored earlier
-- **Ensure** that the `pp.bin` file is the same as the one you stored earlier
+- **Ensure** that the `pp.bin` file is unmodified
 - **Ensure** that the files in `pm` have not been modified either
 
 
