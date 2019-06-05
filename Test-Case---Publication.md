@@ -21,7 +21,7 @@ This test script serves the purpose of making sure that publication of different
   - "Prekey Server: Publishing Prekey Profile" (one for alice and one for bob)
   - "Prekey Server: received success" (one for alice and one for bob)
 - Shut down Pidgin
-- Open up otr.instance_tags in the Pidgin configuration directory. Find the entries for alice@ and bob@ and note down their respective instance tags. They will be referred to as BOB_ITAG and ALICE_TAG below.
+- Open up otr.instance_tags in the Pidgin configuration directory. Find the entries for alice@ and bob@ and note down their respective instance tags. They will be referred to as 'BOB_ITAG' and 'ALICE_TAG' below.
 - **Ensure** the otrng prekey server data directory contains the correct values:
   - A directory tree that looks like this:
     - `4050`
