@@ -40,7 +40,7 @@ This test script serves the purpose of making sure that publication of different
             - (exactly 100 files, ending in `.bin`)
 - Copy the `cp.bin` and `pp.bin` files somewhere, for comparison
 
-### Republishing the Client profile
+### Republishing the Client Profile
 
 - Open `otr4.client_profile` in the Pidgin configuration directory and delete the line for alice@, and the following line (this should leave only two lines left in the file).
 - Start Pidgin
@@ -54,8 +54,20 @@ This test script serves the purpose of making sure that publication of different
 - **Ensure** that the `pp.bin` file is unmodified
 - **Ensure** that the files in `pm` have not been modified either
 
+### Republishing the Prekey Profile
 
-- TODO: write another test case that triggers prekey profile publication
+- Open `otr4.prekey_profile` in the Pidgin configuration directory and delete the line for alice@, and the following line (this should leave only two lines left in the file).
+- Start Pidgin
+- **Ensure** that you see (in the console output) (the order will vary)
+  - "Prekey Server: we have 'x' prekey messages stored"
+  - Start an offline conversation with Bob.
+  - This should trigger the publication of the new client profile: this line should show up "Prekey Server: Publishing Prekey Profile" and "Prekey Server: received success"
+- Shut down Pidgin
+- Look in the prekey server data storage tree, inside `93C5`/`93C56F4408CFF66F0A929AEA8E3940E753C3275E5622582AE3010E7277B7696C`/ALICE_ITAG
+- **Ensure** that the `pp.bin` file is different from the one you stored earlier
+- **Ensure** that the `cp.bin` file is unmodified
+- **Ensure** that the files in `pm` have not been modified either
+
 - TODO: write another test case where we remove the long term key, trigger publication of both client profile and prekey profile
 - TODO: start a non-interactive conversation and make sure a prekey message disappears from the server
 - TODO: remove all prekey messages from the server, and make sure a republication happens, without touching the client profile and prekey profile
