@@ -5,7 +5,7 @@
 - Start Pidgin:
   - Enable alice@ and bob@
   - Shut down Pidgin
-- Remove all published values in prekey server.
+- Remove all published values in prekey server by deleting the keys folder.
 - Remove all files starting with `otr4.` in the Pidgin configuration directory (defaults to `~/.purple`). 
 - Remove any entries in the `otr.fingerprints` file (in the Pidgin configuration directory) that is for alice@ or bob@
 - Make sure the XMPP server, otrng prekey server and XMPP prekey server are running
